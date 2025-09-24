@@ -4,7 +4,7 @@ Velkommen til organisationens coding convention. Her finder du retningslinjer og
 
 ## Indhold
 
-- [01 - Kodeformat og navngivning](#01‐Kodeformat-og-navngivning)
+- [01 - Kodeformat og navngivning](/%2301‐Kodeformat‐og‐navngivning)
 - [02 - Github og projektstruktur](02 - Github og projektstruktur.md)
 - [03 - Credentials og Bitwarden](03 - Credentials og Bitwarden.md)
 - [04 - Linters og formattering](04 - Linters og formattering.md)
