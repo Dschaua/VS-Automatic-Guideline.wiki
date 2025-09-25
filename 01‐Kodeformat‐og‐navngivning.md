@@ -28,16 +28,48 @@
 
     SELECT first_name FROM user_profile; 
 
+## PascalCase for enum-navne og deres medlemmer: 
+    public enum UserRole
+    {
+        Admin,
+        Editor,
+        Viewer
+    }
+
+
 ## Kommentarstruktur: 
 
 ### C# 
+    /// <summary>
+    /// Henter brugerens profil baseret på ID.
+    /// </summary>
+    /// <param name="id">Brugerens unikke ID.</param>
+    /// <returns>Et User-objekt med profiloplysninger.</returns>
+    public User GetUser(int id) { ... }
 
-     /// <summary>Henter brugerens profil.</summary> 
+    /// <summary>
+    /// Gemmer ændringer i databasen.
+    /// </summary>
+    /// <remarks>
+    /// Denne metode kalder SaveChangesAsync på DbContext.
+    /// </remarks>
+    public async Task SaveAsync() { ... }
 
-     public User GetUser(int id) { ... } 
 
 ### JS/TS: 
-    JSDoc 
+    /**
+    * Henter brugerdata fra API.
+    * @param id - Brugerens ID.
+    * @returns Promise med brugerdata.
+    */
+    async function fetchUser(id: string): Promise<User> { ... }
+
+    /**
+    * Validerer en JWT-token.
+    * @param token - JWT-token som skal valideres.
+    * @returns Boolean der angiver om token er gyldig.
+    */
+
 
 ### TypeScript 
 
