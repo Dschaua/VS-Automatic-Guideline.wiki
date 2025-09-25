@@ -27,6 +27,7 @@ Brug Bitwarden Implementation
 
 * Brug dummy credentials eller mock services i testmiljøer
 * Aldrig rigtige API-nøgler i test eller staging
+* Brug steder så som [Mockaroo](https://www.mockaroo.com/) 
 
 ## Best Practices
 
