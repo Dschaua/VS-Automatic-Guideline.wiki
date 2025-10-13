@@ -2,7 +2,7 @@
 
 Velkommen til VS Automatic A/S coding convention. Her finder du retningslinjer og eksempler for god kodepraksis.
 
-<h1 align="left">🧾 De Ti Bud for Kodekonventioner</h1>
+<h1 align="center">🧾 De Ti Bud for Kodekonventioner</h1>
 
 
 
