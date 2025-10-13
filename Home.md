@@ -1,4 +1,4 @@
-# Coding Convention Wiki
+<h1 align="center"> Coding Convention Wiki </h1>
 
 Velkommen til VS Automatic A/S coding convention. Her finder du retningslinjer og eksempler for god kodepraksis.
 
