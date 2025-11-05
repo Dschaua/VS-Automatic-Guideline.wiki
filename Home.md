@@ -58,8 +58,8 @@ Undgå magiske tal, duplikeret logik og “God Classes”. Refaktorer ofte og re
 
 ## Indhold
 
-- [01 - Kodeformat og navngivning](01‐Kodeformat‐og‐navngivning)
-- [02 - Github og projektstruktur](02-Github-og-projektstruktur)
+- [02 - Kodeformat og navngivning](01‐Kodeformat‐og‐navngivning)
+- [01 - Github og projektstruktur](02-Github-og-projektstruktur)
 - [03 - Credentials og Bitwarden](03-Credentials-og-Bitwarden.)
 - [04 - Linters og formattering](04-Linters-og-formattering)
 - [05 - Testing og CI/CD](05-Testing-og-CI/CD)
